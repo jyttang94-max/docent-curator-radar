@@ -1,9 +1,9 @@
 # Docent Curator Radar - 수집 결과
 
-- 실행 시각(UTC): 2026-12-01T10:17:05.101912+00:00
+- 실행 시각(UTC): 2026-12-02T05:10:45.792149+00:00
 - 접속 성공: 28/29
 - 접속 실패: 1
-- 신규 또는 변경 후보: 8
+- 신규 또는 변경 후보: 9
 
 > 모집 중 여부와 마감일은 아직 검증되지 않은 후보입니다.
 
@@ -17,6 +17,7 @@
 - [한국전통미술융합진흥원] [전문인력 양성](https://ktaca.or.kr/184) - title_changed
 - [한국전통미술융합진흥원] [한국전통미술도슨트 과정](https://ktaca.or.kr/168) - title_changed
 - [한국전통미술융합진흥원] [국가유산 큐레이터 과정](https://ktaca.or.kr/186) - title_changed
+- [국립중앙박물관] [[국립중앙박물관] 국립중앙박물관, 큐레이터와의 대화 12월 프로그램 소개](https://www.museum.go.kr/MUSEUM/contents/M0701040000.do?schM=view&catCustomType=post&arcId=24128) - new_candidate
 
 ## 접속 실패
 
