@@ -11,7 +11,7 @@
       "도슨트 양성",
       "도슨트 양성교육"
     ],
-    "last_seen": "2026-12-02T05:10:45.792149+00:00",
+    "last_seen": "2026-12-02T17:05:49.572611+00:00",
     "recruitment_terms": [],
     "activity_terms": [],
     "schedule_terms": [],
@@ -30,8 +30,28 @@
       "도슨트 양성",
       "도슨트 양성교육"
     ],
-    "last_seen": "2026-12-02T05:10:45.792149+00:00",
+    "last_seen": "2026-12-02T17:05:49.572611+00:00",
     "recruitment_terms": [],
+    "activity_terms": [],
+    "schedule_terms": [],
+    "verification": "unverified_candidate",
+    "first_seen": "2026-10-21T02:25:02.736376+00:00"
+  },
+  {
+    "change": "title_changed",
+    "id": "be7e925b7ce58bcbb6a7",
+    "institution": "서울도슨트협회",
+    "title": "[모집] 2026 서울도슨트협회 봄학기 교육생(준회원) 및 교육 프로그램 공개 모집",
+    "url": "https://www.seouldocent.kr/news/26",
+    "source_url": "https://www.seouldocent.kr/news",
+    "keywords": [
+      "도슨트"
+    ],
+    "last_seen": "2026-12-02T17:05:49.572611+00:00",
+    "recruitment_terms": [
+      "모집",
+      "교육생"
+    ],
     "activity_terms": [],
     "schedule_terms": [],
     "verification": "unverified_candidate",
@@ -47,7 +67,7 @@
     "keywords": [
       "전문인력 양성"
     ],
-    "last_seen": "2026-12-02T05:10:45.792149+00:00",
+    "last_seen": "2026-12-02T17:05:49.572611+00:00",
     "recruitment_terms": [],
     "activity_terms": [],
     "schedule_terms": [],
@@ -65,7 +85,7 @@
       "도슨트",
       "한국전통미술도슨트"
     ],
-    "last_seen": "2026-12-02T05:10:45.792149+00:00",
+    "last_seen": "2026-12-02T17:05:49.572611+00:00",
     "recruitment_terms": [],
     "activity_terms": [],
     "schedule_terms": [],
@@ -83,7 +103,7 @@
       "큐레이터",
       "국가유산 큐레이터"
     ],
-    "last_seen": "2026-12-02T05:10:45.792149+00:00",
+    "last_seen": "2026-12-02T17:05:49.572611+00:00",
     "recruitment_terms": [],
     "activity_terms": [],
     "schedule_terms": [],
@@ -100,7 +120,7 @@
     "keywords": [
       "전문인력 양성"
     ],
-    "last_seen": "2026-12-02T05:10:45.792149+00:00",
+    "last_seen": "2026-12-02T17:05:49.572611+00:00",
     "recruitment_terms": [],
     "activity_terms": [],
     "schedule_terms": [],
@@ -118,7 +138,7 @@
       "도슨트",
       "한국전통미술도슨트"
     ],
-    "last_seen": "2026-12-02T05:10:45.792149+00:00",
+    "last_seen": "2026-12-02T17:05:49.572611+00:00",
     "recruitment_terms": [],
     "activity_terms": [],
     "schedule_terms": [],
@@ -137,28 +157,11 @@
       "큐레이터 과정",
       "국가유산 큐레이터"
     ],
-    "last_seen": "2026-12-02T05:10:45.792149+00:00",
+    "last_seen": "2026-12-02T17:05:49.572611+00:00",
     "recruitment_terms": [],
     "activity_terms": [],
     "schedule_terms": [],
     "verification": "unverified_candidate",
     "first_seen": "2026-10-21T02:25:02.736376+00:00"
-  },
-  {
-    "change": "new_candidate",
-    "id": "fa369705b300d4f39e45",
-    "institution": "국립중앙박물관",
-    "title": "[국립중앙박물관] 국립중앙박물관, 큐레이터와의 대화 12월 프로그램 소개",
-    "url": "https://www.museum.go.kr/MUSEUM/contents/M0701040000.do?schM=view&catCustomType=post&arcId=24128",
-    "source_url": "https://www.museum.go.kr/",
-    "keywords": [
-      "큐레이터"
-    ],
-    "last_seen": "2026-12-02T05:10:45.792149+00:00",
-    "recruitment_terms": [],
-    "activity_terms": [],
-    "schedule_terms": [],
-    "verification": "unverified_candidate",
-    "first_seen": "2026-12-02T05:10:45.792149+00:00"
   }
 ]
