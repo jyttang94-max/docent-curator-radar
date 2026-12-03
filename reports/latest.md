@@ -1,9 +1,9 @@
 # Docent Curator Radar - 수집 결과
 
-- 실행 시각(UTC): 2026-12-03T09:34:48.192453+00:00
-- 접속 성공: 27/29
-- 접속 실패: 2
-- 신규 또는 변경 후보: 8
+- 실행 시각(UTC): 2026-12-03T21:15:02.987873+00:00
+- 접속 성공: 25/29
+- 접속 실패: 4
+- 신규 또는 변경 후보: 11
 
 > 모집 중 여부와 마감일은 아직 검증되지 않은 후보입니다.
 
@@ -14,11 +14,16 @@
 - [한국전통미술융합진흥원] [전문인력 양성과정](https://ktaca.or.kr/184) - title_changed
 - [한국전통미술융합진흥원] [한국전통미술도슨트 커리큘럼](https://ktaca.or.kr/168) - title_changed
 - [한국전통미술융합진흥원] [국가유산 큐레이터 커리큘럼](https://ktaca.or.kr/186) - title_changed
+- [한국전통미술융합진흥원] [한국전통미술 도슨트](https://ktaca.or.kr/168) - title_changed
+- [한국전통미술융합진흥원] [국가유산 큐레이터](https://ktaca.or.kr/186) - title_changed
+- [한국전통미술융합진흥원] [도슨트 카페](https://cafe.naver.com/ktaca3326) - title_changed
 - [한국전통미술융합진흥원] [전문인력 양성](https://ktaca.or.kr/184) - title_changed
 - [한국전통미술융합진흥원] [한국전통미술도슨트 과정](https://ktaca.or.kr/168) - title_changed
 - [한국전통미술융합진흥원] [국가유산 큐레이터 과정](https://ktaca.or.kr/186) - title_changed
 
 ## 접속 실패
 
-- 뮤지엄 산: https://www.museumsan.org/ - ConnectTimeout: HTTPSConnectionPool(host='www.museumsan.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.museumsan.org', port=443) at 0x77abddddd750>, 'Connection to www.museumsan.org timed out. (connect timeout=20)'))
+- 경기도미술관: https://gmoma.ggcf.kr/ - HTTPError: 403 Client Error: Forbidden for url: https://gmoma.ggcf.kr/
+- 경기도박물관: https://musenet.ggcf.kr/ - HTTPError: 403 Client Error: Forbidden for url: https://musenet.ggcf.kr/
+- 경기문화재단: https://www.ggcf.kr/ - HTTPError: 403 Client Error: Forbidden for url: https://www.ggcf.kr/
 - 한국사립미술관협회: https://www.artmuseums.or.kr/ - SSLError: HTTPSConnectionPool(host='www.artmuseums.or.kr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))
