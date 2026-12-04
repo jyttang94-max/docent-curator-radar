@@ -1,8 +1,8 @@
 # Docent Curator Radar - 수집 결과
 
-- 실행 시각(UTC): 2026-12-03T21:15:02.987873+00:00
-- 접속 성공: 25/29
-- 접속 실패: 4
+- 실행 시각(UTC): 2026-12-04T10:51:42.264421+00:00
+- 접속 성공: 27/29
+- 접속 실패: 2
 - 신규 또는 변경 후보: 11
 
 > 모집 중 여부와 마감일은 아직 검증되지 않은 후보입니다.
@@ -14,16 +14,14 @@
 - [한국전통미술융합진흥원] [전문인력 양성과정](https://ktaca.or.kr/184) - title_changed
 - [한국전통미술융합진흥원] [한국전통미술도슨트 커리큘럼](https://ktaca.or.kr/168) - title_changed
 - [한국전통미술융합진흥원] [국가유산 큐레이터 커리큘럼](https://ktaca.or.kr/186) - title_changed
-- [한국전통미술융합진흥원] [한국전통미술 도슨트](https://ktaca.or.kr/168) - title_changed
-- [한국전통미술융합진흥원] [국가유산 큐레이터](https://ktaca.or.kr/186) - title_changed
-- [한국전통미술융합진흥원] [도슨트 카페](https://cafe.naver.com/ktaca3326) - title_changed
+- [한국전통미술융합진흥원] [[월간 스터디 모집] 도슨트를 위한 한국사·미술사 | 국중 소장품 중심으로 [월간 스터디 모집] 도슨트를 위한 한국사·미술사 | 국중 소장품 중심으로](https://www.ktaca.or.kr/199/?idx=176787897&bmode=view) - new_candidate
+- [한국전통미술융합진흥원] [도슨트](https://ktaca.or.kr/168) - title_changed
+- [한국전통미술융합진흥원] [큐레이터](https://ktaca.or.kr/186) - title_changed
 - [한국전통미술융합진흥원] [전문인력 양성](https://ktaca.or.kr/184) - title_changed
 - [한국전통미술융합진흥원] [한국전통미술도슨트 과정](https://ktaca.or.kr/168) - title_changed
 - [한국전통미술융합진흥원] [국가유산 큐레이터 과정](https://ktaca.or.kr/186) - title_changed
 
 ## 접속 실패
 
-- 경기도미술관: https://gmoma.ggcf.kr/ - HTTPError: 403 Client Error: Forbidden for url: https://gmoma.ggcf.kr/
-- 경기도박물관: https://musenet.ggcf.kr/ - HTTPError: 403 Client Error: Forbidden for url: https://musenet.ggcf.kr/
-- 경기문화재단: https://www.ggcf.kr/ - HTTPError: 403 Client Error: Forbidden for url: https://www.ggcf.kr/
+- 뮤지엄 산: https://www.museumsan.org/ - ConnectTimeout: HTTPSConnectionPool(host='www.museumsan.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.museumsan.org', port=443) at 0x7d4aa80f38d0>, 'Connection to www.museumsan.org timed out. (connect timeout=20)'))
 - 한국사립미술관협회: https://www.artmuseums.or.kr/ - SSLError: HTTPSConnectionPool(host='www.artmuseums.or.kr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))

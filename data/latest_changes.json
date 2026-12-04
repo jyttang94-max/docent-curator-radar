@@ -11,7 +11,7 @@
       "도슨트 양성",
       "도슨트 양성교육"
     ],
-    "last_seen": "2026-12-03T21:15:02.987873+00:00",
+    "last_seen": "2026-12-04T10:51:42.264421+00:00",
     "recruitment_terms": [],
     "activity_terms": [],
     "schedule_terms": [],
@@ -30,7 +30,7 @@
       "도슨트 양성",
       "도슨트 양성교육"
     ],
-    "last_seen": "2026-12-03T21:15:02.987873+00:00",
+    "last_seen": "2026-12-04T10:51:42.264421+00:00",
     "recruitment_terms": [],
     "activity_terms": [],
     "schedule_terms": [],
@@ -47,7 +47,7 @@
     "keywords": [
       "전문인력 양성"
     ],
-    "last_seen": "2026-12-03T21:15:02.987873+00:00",
+    "last_seen": "2026-12-04T10:51:42.264421+00:00",
     "recruitment_terms": [],
     "activity_terms": [],
     "schedule_terms": [],
@@ -65,7 +65,7 @@
       "도슨트",
       "한국전통미술도슨트"
     ],
-    "last_seen": "2026-12-03T21:15:02.987873+00:00",
+    "last_seen": "2026-12-04T10:51:42.264421+00:00",
     "recruitment_terms": [],
     "activity_terms": [],
     "schedule_terms": [],
@@ -83,7 +83,7 @@
       "큐레이터",
       "국가유산 큐레이터"
     ],
-    "last_seen": "2026-12-03T21:15:02.987873+00:00",
+    "last_seen": "2026-12-04T10:51:42.264421+00:00",
     "recruitment_terms": [],
     "activity_terms": [],
     "schedule_terms": [],
@@ -91,16 +91,35 @@
     "first_seen": "2026-10-21T02:25:02.736376+00:00"
   },
   {
+    "change": "new_candidate",
+    "id": "3c760bcd2fc252766fdc",
+    "institution": "한국전통미술융합진흥원",
+    "title": "[월간 스터디 모집] 도슨트를 위한 한국사·미술사 | 국중 소장품 중심으로 [월간 스터디 모집] 도슨트를 위한 한국사·미술사 | 국중 소장품 중심으로",
+    "url": "https://www.ktaca.or.kr/199/?idx=176787897&bmode=view",
+    "source_url": "https://www.ktaca.or.kr/",
+    "keywords": [
+      "도슨트"
+    ],
+    "last_seen": "2026-12-04T10:51:42.264421+00:00",
+    "recruitment_terms": [
+      "모집"
+    ],
+    "activity_terms": [],
+    "schedule_terms": [],
+    "verification": "unverified_candidate",
+    "first_seen": "2026-12-04T10:51:42.264421+00:00"
+  },
+  {
     "change": "title_changed",
     "id": "6500a8b4fce4bcdfb6e7",
     "institution": "한국전통미술융합진흥원",
-    "title": "한국전통미술 도슨트",
+    "title": "도슨트",
     "url": "https://ktaca.or.kr/168",
     "source_url": "https://www.ktaca.or.kr/168",
     "keywords": [
       "도슨트"
     ],
-    "last_seen": "2026-12-03T21:15:02.987873+00:00",
+    "last_seen": "2026-12-04T10:51:42.264421+00:00",
     "recruitment_terms": [],
     "activity_terms": [],
     "schedule_terms": [],
@@ -111,31 +130,13 @@
     "change": "title_changed",
     "id": "11e838a59fa317d72dd3",
     "institution": "한국전통미술융합진흥원",
-    "title": "국가유산 큐레이터",
+    "title": "큐레이터",
     "url": "https://ktaca.or.kr/186",
     "source_url": "https://www.ktaca.or.kr/168",
     "keywords": [
-      "큐레이터",
-      "국가유산 큐레이터"
+      "큐레이터"
     ],
-    "last_seen": "2026-12-03T21:15:02.987873+00:00",
-    "recruitment_terms": [],
-    "activity_terms": [],
-    "schedule_terms": [],
-    "verification": "unverified_candidate",
-    "first_seen": "2026-10-21T02:25:02.736376+00:00"
-  },
-  {
-    "change": "title_changed",
-    "id": "759bb2edf24748638b54",
-    "institution": "한국전통미술융합진흥원",
-    "title": "도슨트 카페",
-    "url": "https://cafe.naver.com/ktaca3326",
-    "source_url": "https://www.ktaca.or.kr/168",
-    "keywords": [
-      "도슨트"
-    ],
-    "last_seen": "2026-12-03T21:15:02.987873+00:00",
+    "last_seen": "2026-12-04T10:51:42.264421+00:00",
     "recruitment_terms": [],
     "activity_terms": [],
     "schedule_terms": [],
@@ -152,7 +153,7 @@
     "keywords": [
       "전문인력 양성"
     ],
-    "last_seen": "2026-12-03T21:15:02.987873+00:00",
+    "last_seen": "2026-12-04T10:51:42.264421+00:00",
     "recruitment_terms": [],
     "activity_terms": [],
     "schedule_terms": [],
@@ -170,7 +171,7 @@
       "도슨트",
       "한국전통미술도슨트"
     ],
-    "last_seen": "2026-12-03T21:15:02.987873+00:00",
+    "last_seen": "2026-12-04T10:51:42.264421+00:00",
     "recruitment_terms": [],
     "activity_terms": [],
     "schedule_terms": [],
@@ -189,7 +190,7 @@
       "큐레이터 과정",
       "국가유산 큐레이터"
     ],
-    "last_seen": "2026-12-03T21:15:02.987873+00:00",
+    "last_seen": "2026-12-04T10:51:42.264421+00:00",
     "recruitment_terms": [],
     "activity_terms": [],
     "schedule_terms": [],
