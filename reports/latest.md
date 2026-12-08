@@ -1,6 +1,6 @@
 # Docent Curator Radar - 수집 결과
 
-- 실행 시각(UTC): 2026-12-07T21:09:10.643872+00:00
+- 실행 시각(UTC): 2026-12-08T07:20:11.034432+00:00
 - 접속 성공: 28/29
 - 접속 실패: 1
 - 신규 또는 변경 후보: 11
@@ -14,12 +14,12 @@
 - [한국전통미술융합진흥원] [전문인력 양성과정](https://ktaca.or.kr/184) - title_changed
 - [한국전통미술융합진흥원] [한국전통미술도슨트 커리큘럼](https://ktaca.or.kr/168) - title_changed
 - [한국전통미술융합진흥원] [국가유산 큐레이터 커리큘럼](https://ktaca.or.kr/186) - title_changed
+- [한국전통미술융합진흥원] [[모집 종료] 국가유산 큐레이터·한국전통미술도슨트 과정 모집기간 연장 안내 [모집 종료] 국가유산 큐레이터·한국전통미술도슨트 과정 모집기간 연장 안내](https://www.ktaca.or.kr/41/?idx=174404945&bmode=view) - title_changed
 - [한국전통미술융합진흥원] [도슨트](https://ktaca.or.kr/168) - title_changed
 - [한국전통미술융합진흥원] [큐레이터](https://ktaca.or.kr/186) - title_changed
 - [한국전통미술융합진흥원] [전문인력 양성](https://ktaca.or.kr/184) - title_changed
 - [한국전통미술융합진흥원] [한국전통미술도슨트 과정](https://ktaca.or.kr/168) - title_changed
 - [한국전통미술융합진흥원] [국가유산 큐레이터 과정](https://ktaca.or.kr/186) - title_changed
-- [아트선재센터] [2027년 전시연계 배움 프로그램 도슨트 학교 12기](https://artsonje.org/education_program/2027-docent-school-12th-kr) - new_candidate
 
 ## 접속 실패
 
