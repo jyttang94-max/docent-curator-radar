@@ -1,9 +1,9 @@
 # Docent Curator Radar - 수집 결과
 
-- 실행 시각(UTC): 2026-12-09T22:54:02.462212+00:00
-- 접속 성공: 28/29
-- 접속 실패: 1
-- 신규 또는 변경 후보: 11
+- 실행 시각(UTC): 2026-12-10T10:03:08.203516+00:00
+- 접속 성공: 27/29
+- 접속 실패: 2
+- 신규 또는 변경 후보: 10
 
 > 모집 중 여부와 마감일은 아직 검증되지 않은 후보입니다.
 
@@ -11,7 +11,6 @@
 
 - [온느뮤지엄] [도슨트 양성교육 예약하기 Click](https://booking.naver.com/booking/12/bizes/1197288/items/8002078?startDateTime=2026-07-22T00%3A00%3A00%2B09%3A00&tab=details) - title_changed
 - [온느뮤지엄] [전문 도슨트 양성교육 과정 월, 수 19:00](https://booking.naver.com/booking/12/bizes/1197288/items/8002078?startDateTime=2026-07-22T00%3A00%3A00%2B09%3A00&tab=details) - title_changed
-- [서울도슨트협회] [공지 서울도슨트협회 공식 채널 안내: 홈페이지, 인스타그램, 대표전화](https://www.seouldocent.kr/news/347) - title_changed
 - [한국전통미술융합진흥원] [전문인력 양성과정](https://ktaca.or.kr/184) - title_changed
 - [한국전통미술융합진흥원] [한국전통미술도슨트 커리큘럼](https://ktaca.or.kr/168) - title_changed
 - [한국전통미술융합진흥원] [국가유산 큐레이터 커리큘럼](https://ktaca.or.kr/186) - title_changed
@@ -23,4 +22,5 @@
 
 ## 접속 실패
 
+- 뮤지엄 산: https://www.museumsan.org/ - ConnectTimeout: HTTPSConnectionPool(host='www.museumsan.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.museumsan.org', port=443) at 0x7b8f4e8081d0>, 'Connection to www.museumsan.org timed out. (connect timeout=20)'))
 - 한국사립미술관협회: https://www.artmuseums.or.kr/ - SSLError: HTTPSConnectionPool(host='www.artmuseums.or.kr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))
