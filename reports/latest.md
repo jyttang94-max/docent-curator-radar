@@ -1,9 +1,9 @@
 # Docent Curator Radar - 수집 결과
 
-- 실행 시각(UTC): 2026-12-14T09:45:01.010675+00:00
-- 접속 성공: 28/29
-- 접속 실패: 1
-- 신규 또는 변경 후보: 11
+- 실행 시각(UTC): 2026-12-15T04:13:09.639710+00:00
+- 접속 성공: 27/29
+- 접속 실패: 2
+- 신규 또는 변경 후보: 10
 
 > 모집 중 여부와 마감일은 아직 검증되지 않은 후보입니다.
 
@@ -14,7 +14,6 @@
 - [한국전통미술융합진흥원] [전문인력 양성과정](https://ktaca.or.kr/184) - title_changed
 - [한국전통미술융합진흥원] [한국전통미술도슨트 커리큘럼](https://ktaca.or.kr/168) - title_changed
 - [한국전통미술융합진흥원] [국가유산 큐레이터 커리큘럼](https://ktaca.or.kr/186) - title_changed
-- [한국전통미술융합진흥원] [[공고] 2027년 1월 도슨트 자격시험 시행 공고 [공고] 2027년 1월 도슨트 자격시험 시행 공고](https://www.ktaca.or.kr/41/?idx=177001609&bmode=view) - new_candidate
 - [한국전통미술융합진흥원] [도슨트](https://ktaca.or.kr/168) - title_changed
 - [한국전통미술융합진흥원] [큐레이터](https://ktaca.or.kr/186) - title_changed
 - [한국전통미술융합진흥원] [전문인력 양성](https://ktaca.or.kr/184) - title_changed
@@ -23,4 +22,5 @@
 
 ## 접속 실패
 
+- 뮤지엄 산: https://www.museumsan.org/ - ConnectTimeout: HTTPSConnectionPool(host='www.museumsan.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.museumsan.org', port=443) at 0x77e9a75a4350>, 'Connection to www.museumsan.org timed out. (connect timeout=20)'))
 - 한국사립미술관협회: https://www.artmuseums.or.kr/ - SSLError: HTTPSConnectionPool(host='www.artmuseums.or.kr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))
