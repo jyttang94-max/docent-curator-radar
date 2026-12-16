@@ -1,8 +1,8 @@
 # Docent Curator Radar - 수집 결과
 
-- 실행 시각(UTC): 2026-12-15T15:50:54.781987+00:00
-- 접속 성공: 25/29
-- 접속 실패: 4
+- 실행 시각(UTC): 2026-12-16T03:18:47.692443+00:00
+- 접속 성공: 24/29
+- 접속 실패: 5
 - 신규 또는 변경 후보: 10
 
 > 모집 중 여부와 마감일은 아직 검증되지 않은 후보입니다.
@@ -24,5 +24,6 @@
 
 - 경기도미술관: https://gmoma.ggcf.kr/ - HTTPError: 403 Client Error: Forbidden for url: https://gmoma.ggcf.kr/
 - 경기도박물관: https://musenet.ggcf.kr/ - HTTPError: 403 Client Error: Forbidden for url: https://musenet.ggcf.kr/
+- 아모레퍼시픽미술관: https://apma.amorepacific.com/ - HTTPError: 403 Client Error: Forbidden for url: https://apma.amorepacific.com/
 - 경기문화재단: https://www.ggcf.kr/ - HTTPError: 403 Client Error: Forbidden for url: https://www.ggcf.kr/
 - 한국사립미술관협회: https://www.artmuseums.or.kr/ - SSLError: HTTPSConnectionPool(host='www.artmuseums.or.kr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))
