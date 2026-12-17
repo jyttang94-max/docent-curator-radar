@@ -1,8 +1,8 @@
 # Docent Curator Radar - 수집 결과
 
-- 실행 시각(UTC): 2026-12-16T18:30:42.118692+00:00
-- 접속 성공: 27/29
-- 접속 실패: 2
+- 실행 시각(UTC): 2026-12-17T01:57:47.297102+00:00
+- 접속 성공: 24/29
+- 접속 실패: 5
 - 신규 또는 변경 후보: 10
 
 > 모집 중 여부와 마감일은 아직 검증되지 않은 후보입니다.
@@ -22,5 +22,8 @@
 
 ## 접속 실패
 
-- 뮤지엄 산: https://www.museumsan.org/ - ConnectTimeout: HTTPSConnectionPool(host='www.museumsan.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.museumsan.org', port=443) at 0x7f2965725810>, 'Connection to www.museumsan.org timed out. (connect timeout=20)'))
+- 국립민속박물관: https://www.nfm.go.kr/ - ConnectTimeout: HTTPSConnectionPool(host='www.nfm.go.kr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nfm.go.kr', port=443) at 0x762df8449110>, 'Connection to www.nfm.go.kr timed out. (connect timeout=20)'))
+- 대한민국역사박물관: https://www.much.go.kr/ - ConnectTimeout: HTTPSConnectionPool(host='www.much.go.kr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.much.go.kr', port=443) at 0x762df79c8750>, 'Connection to www.much.go.kr timed out. (connect timeout=20)'))
+- 국립현대미술관: https://www.mmca.go.kr/ - ConnectTimeout: HTTPSConnectionPool(host='www.mmca.go.kr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mmca.go.kr', port=443) at 0x762df7115610>, 'Connection to www.mmca.go.kr timed out. (connect timeout=20)'))
+- 뮤지엄 산: https://www.museumsan.org/ - ConnectTimeout: HTTPSConnectionPool(host='www.museumsan.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.museumsan.org', port=443) at 0x762df822d850>, 'Connection to www.museumsan.org timed out. (connect timeout=20)'))
 - 한국사립미술관협회: https://www.artmuseums.or.kr/ - SSLError: HTTPSConnectionPool(host='www.artmuseums.or.kr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))
