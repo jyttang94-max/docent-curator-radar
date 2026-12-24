@@ -1,9 +1,9 @@
 # Docent Curator Radar - 수집 결과
 
-- 실행 시각(UTC): 2026-12-24T02:01:37.517462+00:00
+- 실행 시각(UTC): 2026-12-24T15:13:32.552014+00:00
 - 접속 성공: 28/29
 - 접속 실패: 1
-- 신규 또는 변경 후보: 10
+- 신규 또는 변경 후보: 11
 
 > 모집 중 여부와 마감일은 아직 검증되지 않은 후보입니다.
 
@@ -19,6 +19,7 @@
 - [한국전통미술융합진흥원] [전문인력 양성](https://ktaca.or.kr/184) - title_changed
 - [한국전통미술융합진흥원] [한국전통미술도슨트 과정](https://ktaca.or.kr/168) - title_changed
 - [한국전통미술융합진흥원] [국가유산 큐레이터 과정](https://ktaca.or.kr/186) - title_changed
+- [국립고궁박물관] [국립고궁박물관 교육강사 선발 최종합격자 공고 2026.12.24](https://www.gogung.go.kr/gogung/bbs/BMSR00022/view.do?boardId=7065&menuNo=800088) - new_candidate
 
 ## 접속 실패
 
