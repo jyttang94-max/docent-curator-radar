@@ -1,6 +1,6 @@
 # Docent Curator Radar - 수집 결과
 
-- 실행 시각(UTC): 2026-12-28T18:18:13.820186+00:00
+- 실행 시각(UTC): 2026-12-29T04:03:36.957395+00:00
 - 접속 성공: 28/29
 - 접속 실패: 1
 - 신규 또는 변경 후보: 11
@@ -11,7 +11,6 @@
 
 - [온느뮤지엄] [도슨트 양성교육 예약하기 Click](https://booking.naver.com/booking/12/bizes/1197288/items/8002078?startDateTime=2026-07-22T00%3A00%3A00%2B09%3A00&tab=details) - title_changed
 - [온느뮤지엄] [전문 도슨트 양성교육 과정 월, 수 19:00](https://booking.naver.com/booking/12/bizes/1197288/items/8002078?startDateTime=2026-07-22T00%3A00%3A00%2B09%3A00&tab=details) - title_changed
-- [서울도슨트협회] [공지 서울도슨트협회 2026년 종강식 및 연말 파티 「아카이브: 수작(秀作)들의 밤」 성료](https://www.seouldocent.kr/news/416) - title_changed
 - [한국전통미술융합진흥원] [전문인력 양성과정](https://ktaca.or.kr/184) - title_changed
 - [한국전통미술융합진흥원] [한국전통미술도슨트 커리큘럼](https://ktaca.or.kr/168) - title_changed
 - [한국전통미술융합진흥원] [국가유산 큐레이터 커리큘럼](https://ktaca.or.kr/186) - title_changed
@@ -20,6 +19,7 @@
 - [한국전통미술융합진흥원] [전문인력 양성](https://ktaca.or.kr/184) - title_changed
 - [한국전통미술융합진흥원] [한국전통미술도슨트 과정](https://ktaca.or.kr/168) - title_changed
 - [한국전통미술융합진흥원] [국가유산 큐레이터 과정](https://ktaca.or.kr/186) - title_changed
+- [국립중앙박물관] [2027년 1월 국립중앙박물관 교육 일정](https://www.museum.go.kr/MUSEUM/contents/M0701010000.do?schM=view&catCustomType=united&catId=128&arcId=24186) - new_candidate
 
 ## 접속 실패
 
