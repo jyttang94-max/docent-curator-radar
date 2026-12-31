@@ -1,15 +1,17 @@
 # Docent Curator Radar - 수집 결과
 
-- 실행 시각(UTC): 2026-12-30T15:38:53.517767+00:00
+- 실행 시각(UTC): 2026-12-31T02:00:29.085951+00:00
 - 접속 성공: 28/29
 - 접속 실패: 1
-- 신규 또는 변경 후보: 10
+- 신규 또는 변경 후보: 12
 
 > 모집 중 여부와 마감일은 아직 검증되지 않은 후보입니다.
 
 ## 신규 및 변경 후보
 
 - [온느뮤지엄] [도슨트 양성교육 예약하기 Click](https://booking.naver.com/booking/12/bizes/1197288/items/8002078?startDateTime=2026-07-22T00%3A00%3A00%2B09%3A00&tab=details) - title_changed
+- [온느뮤지엄] [예술의전당 <미라, 봉인된 신비> 도슨트 10시 30분 13시 14시 50분](https://booking.naver.com/booking/12/bizes/1197288/items/8124526?startDateTime=2026-07-22T00%3A00%3A00%2B09%3A00&tab=details) - title_changed
+- [온느뮤지엄] [예술의전당 <우피치미술관 특별전> 도슨트 11시 1시30분 15시 16시30](https://booking.naver.com/booking/12/bizes/1197288/items/8312618?startDateTime=2026-07-22T00%3A00%3A00%2B09%3A00&tab=details) - new_candidate
 - [온느뮤지엄] [전문 도슨트 양성교육 과정 월, 수 19:00](https://booking.naver.com/booking/12/bizes/1197288/items/8002078?startDateTime=2026-07-22T00%3A00%3A00%2B09%3A00&tab=details) - title_changed
 - [한국전통미술융합진흥원] [전문인력 양성과정](https://ktaca.or.kr/184) - title_changed
 - [한국전통미술융합진흥원] [한국전통미술도슨트 커리큘럼](https://ktaca.or.kr/168) - title_changed
